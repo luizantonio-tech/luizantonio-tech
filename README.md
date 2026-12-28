@@ -42,22 +42,19 @@ Meu objetivo é simples: escrever código cada vez melhor, construir soluções 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,c,git,github,vscode,vercel" alt="HTML, CSS, JavaScript, C, Git, GitHub, VS Code e Vercel" />
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,c,git,github,vscode,vercel" alt="HTML, CSS, JavaScript, Tailwind CSS, C, Git, GitHub, VS Code e Vercel" />
 
 </div>
 
 ## 📌 Projetos em destaque
 
-- **[Projeto PDV](https://github.com/luizantonio-tech/projeto-pdv)** — projeto de ponto de venda criado para praticar estrutura, layout e boas práticas de front-end.
-- **[Sistema de Açougue](https://github.com/luizantonio-tech/sistema-de-acougue)** — sistema simples e intuitivo em HTML, CSS e JavaScript para selecionar produtos, gerenciar o carrinho e calcular o total.
-- **[Projeto Android](https://github.com/luizantonio-tech/projeto-android)** — projeto de estudos em desenvolvimento web.
+- **[Meu site](https://luizantonio-tech.vercel.app/)** — minha página pessoal na web.
+- **[luiz-antonio-damasceno-main](https://github.com/luizantonio-tech/luiz-antonio-damasceno-main)** — projeto web em HTML, Tailwind CSS e JavaScript.
+- **[luiz-antonio-damasceno-pereira-main](https://github.com/luizantonio-tech/luiz-antonio-damasceno-pereira-main)** — projeto web em HTML, Tailwind CSS e JavaScript.
 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=luizantonio-tech&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Luiz Antônio" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizantonio-tech&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas por Luiz Antônio" />
 
 <img src="https://streak-stats.demolab.com?user=luizantonio-tech&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Luiz Antônio" />
 
