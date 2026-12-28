@@ -32,6 +32,9 @@ Meu objetivo é simples: escrever código cada vez melhor, construir soluções 
 <a href="https://www.instagram.com/luizantonio.web/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram%20profissional-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profissional" />
 </a>
+<a href="https://www.linkedin.com/in/luiz-antonio-40338639a/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <a href="https://github.com/luizantonio-tech" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
@@ -65,6 +68,18 @@ Meu objetivo é simples: escrever código cada vez melhor, construir soluções 
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=luizantonio-tech&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade de Luiz Antônio" />
+
+</div>
+
+## ⌘ Atividade de commits
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luizantonio-tech/luizantonio-tech/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luizantonio-tech/luizantonio-tech/output/pacman-contribution-graph.svg" />
+  <img alt="Animação do Pac-Man percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/luizantonio-tech/luizantonio-tech/output/pacman-contribution-graph.svg" />
+</picture>
 
 </div>
 
