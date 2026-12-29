@@ -42,17 +42,11 @@ Meu objetivo é simples: escrever código cada vez melhor, construir soluções 
 
 </div>
 
-## 📌 Projetos em destaque
-
-- **[Meu site](https://luizantonio-tech.vercel.app/)** — minha página pessoal na web.
-- **[luiz-antonio-damasceno-main](https://github.com/luizantonio-tech/luiz-antonio-damasceno-main)** — projeto web em HTML, Tailwind CSS e JavaScript.
-- **[luiz-antonio-damasceno-pereira-main](https://github.com/luizantonio-tech/luiz-antonio-damasceno-pereira-main)** — projeto web em HTML, Tailwind CSS e JavaScript.
-
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=luizantonio-tech&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições de Luiz Antônio" />
+<img src="https://streak-stats.demolab.com?user=luizantonio-tech&hide_border=true&locale=pt_BR&background=0D1117&ring=C13BD6&fire=C13BD6&currStreakNum=C13BD6&currStreakLabel=D98CC4&sideLabels=D98CC4&sideNums=FFFFFF&dates=9E8AA6&stroke=2A0E2E" alt="Sequência de contribuições de Luiz Antônio" />
 
 </div>
 
